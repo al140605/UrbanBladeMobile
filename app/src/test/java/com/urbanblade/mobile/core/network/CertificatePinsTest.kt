@@ -14,6 +14,7 @@ import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Assert.fail
 import org.junit.Before
+import org.junit.Ignore
 import org.junit.Test
 import java.net.InetAddress
 import java.util.concurrent.TimeUnit
@@ -97,7 +98,9 @@ class CertificatePinsTest {
         }
     }
 
-    // Comprobación obligatoria del certificado público de producción, sin token ni datos de usuario.
+    // Comprobación del certificado público de producción, sin token ni datos de usuario.
+    // Desactivada al cerrar el proyecto: si el dominio vuelve a estar en línea, quitar @Ignore.
+    @Ignore("Proyecto finalizado (diciembre de 2026): el dominio de la API ya no responde")
     @Test
     fun `en vivo - la API real coincide con los pins y un pin falso se rechaza`() {
         val request = Request.Builder().url("https://${CertificatePins.API_HOST}/up").build()
