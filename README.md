@@ -1,5 +1,9 @@
 # UrbanBlade · Android
 
+> **Proyecto finalizado (diciembre de 2026).** UrbanBlade concluyó como proyecto académico tras un año de trabajo.
+> El repositorio se conserva como referencia: ya no recibe desarrollo ni mantenimiento, y los servicios
+> en la nube pueden no estar disponibles.
+
 Aplicación Android nativa para reservas y operación de barbería. Desarrollada con Kotlin y Jetpack Compose; consume la API de UrbanBlade y adapta la navegación al rol de la sesión.
 
 [Documentación](docs/README.md) · [Arquitectura](docs/ARQUITECTURA.md) · [Pruebas](docs/PRUEBAS.md) · [Contribución](CONTRIBUTING.md) · [Seguridad](SECURITY.md)
